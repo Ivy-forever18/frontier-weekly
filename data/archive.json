@@ -638,5 +638,55 @@
     "url": "https://arxiv.org/abs/2611.18514v1",
     "title": "网页 agent 为什么会点错按钮：用机制可解释性做失败归因",
     "published_at": "2026-11-16T07:27:33.394Z"
+  },
+  {
+    "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
+    "title": "AWS Quick把Meta广告和多Agent塞进同一工作台",
+    "published_at": "2026-11-23T08:25:17.011Z"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/",
+    "title": "微软把Office装进Copilot，押注“工作新OS”",
+    "published_at": "2026-11-23T08:25:17.011Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
+    "title": "Anthropic IPO前，三家长线资金为何敢下重注",
+    "published_at": "2026-11-23T08:25:17.011Z"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+    "title": "200万个“金丝雀”提示词，测出AI供应链泄密",
+    "published_at": "2026-11-23T08:25:17.011Z"
+  },
+  {
+    "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
+    "title": "美团拆解商家AI助手：评测如何形成优化闭环",
+    "published_at": "2026-11-23T08:25:17.011Z"
+  },
+  {
+    "url": "https://github.com/Tencent/teamai-cli",
+    "title": "腾讯开源teamai-cli，想让每个团队AI Native",
+    "published_at": "2026-11-23T08:25:17.011Z"
+  },
+  {
+    "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/",
+    "title": "Agent开始自己买单：Bedrock接入AWS Marketplace支付",
+    "published_at": "2026-11-23T08:25:17.011Z"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.27963v1",
+    "title": "世界模型学会“不穿模”，机器人和仿真先受益",
+    "published_at": "2026-11-23T08:25:17.011Z"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.27924v1",
+    "title": "BioEmu2把生物分子动力学仿真提速到新量级",
+    "published_at": "2026-11-23T08:25:17.011Z"
+  },
+  {
+    "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+    "title": "OpenAI用Codex流水线给ChatGPT做性能体检",
+    "published_at": "2026-11-23T08:25:17.011Z"
   }
 ]
