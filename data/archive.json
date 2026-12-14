@@ -783,5 +783,55 @@
     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
     "title": "CellGemma：预测细胞反应，加速癌症研究",
     "published_at": "2026-12-07T09:12:59.174Z"
+  },
+  {
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+    "title": "Claude 托管 Agent 登陆 Amazon Bedrock（预览）",
+    "published_at": "2026-12-14T15:01:02.764Z"
+  },
+  {
+    "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+    "title": "Agent 自己下单付款：AgentCore payments 接入 Stripe、PayPal、Amazon Pay",
+    "published_at": "2026-12-14T15:01:02.765Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "title": "传 OpenAI 11 月多数收入目标未达：模型层溢价开始承压",
+    "published_at": "2026-12-14T15:01:02.765Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "title": "数据中心散热创业公司 Karman 融资 3.2 亿美元",
+    "published_at": "2026-12-14T15:01:02.765Z"
+  },
+  {
+    "url": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+    "title": "美团把业务本体（Ontology）喂给 Agent，用在搜索运营",
+    "published_at": "2026-12-14T15:01:02.765Z"
+  },
+  {
+    "url": "https://github.com/alibaba/open-guardrail",
+    "title": "阿里开源 open-guardrail：不只筛 Agent 说什么，而是拦它做什么",
+    "published_at": "2026-12-14T15:01:02.765Z"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "title": "Mozilla 用 GPT-6 Cyber 三周找到 146 个 Firefox 缺陷",
+    "published_at": "2026-12-14T15:01:02.765Z"
+  },
+  {
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "title": "meshmuse：让 AI 直接在你 Blender 场景里建模型、材质和灯",
+    "published_at": "2026-12-14T15:01:02.765Z"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.19037v1",
+    "title": "SCHetch：让视觉模型从图片反推可验证的 PCB 原理图",
+    "published_at": "2026-12-14T15:01:02.765Z"
+  },
+  {
+    "url": "https://github.com/QwenLM/Qwen-Image-Layered",
+    "title": "Qwen-Image-Layered：把生成图拆成可编辑的图层",
+    "published_at": "2026-12-14T15:01:02.765Z"
   }
 ]
